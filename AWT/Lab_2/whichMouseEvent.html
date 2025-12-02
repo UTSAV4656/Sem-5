@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Mouse Event</title>
+</head>
+
+<body>
+    <button onclick="identifyEvent(event)" ondblclick="identifyEvent(event)"
+        onmouseover="identifyEvent(event)">click</button>
+
+    <script>
+        function identifyEvent(e) {
+            console.log(e.type)
+        }
+    </script>
+</body>
+
+</html>

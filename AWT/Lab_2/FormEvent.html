@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<script>
+    function identifyEvent(e) {
+        console.log("Form Event Fired:", e.type);
+    }
+</script>
+
+<body>
+
+    <form 
+        onsubmit="identifyEvent(event)"
+        onreset="identifyEvent(event)"
+        onfocus="identifyEvent(event)"
+        onblur="identifyEvent(event)"
+        onchange="identifyEvent(event)"
+    >
+
+        <input type="text" placeholder="Type something"
+            onfocus="identifyEvent(event)"
+            onblur="identifyEvent(event)"
+            onchange="identifyEvent(event)"
+        >
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
+
+
+
