@@ -1,0 +1,31 @@
+<!-- write js that handels following mouse event -->
+<!-- 1.if right click diplayed "right clicked" -->
+<!-- 2.if left click diplayed "left clicked" -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mouse Click Example</title>
+</head>
+
+<body>
+
+    <script>
+        document.addEventListener('click', function (event) {
+            if (event.button === 0) {
+                alert("Left clicked");
+            }
+        });
+
+        document.addEventListener('contextmenu', function (event) {
+            event.preventDefault();
+            alert("Right clicked");
+        });
+    </script>
+
+    <p>Click anywhere on the page</p>
+
+</body>
+
+</html>

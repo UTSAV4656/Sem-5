@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Checkbox Selection</title>
+</head>
+<body>
+
+<h2>Select Roll Numbers:</h2>
+
+<form id="rollForm">
+    <input type="checkbox" name="roll" value="101"> 101<br>
+    <input type="checkbox" name="roll" value="102"> 102<br>
+    <input type="checkbox" name="roll" value="103"> 103<br>
+    <input type="checkbox" name="roll" value="104"> 104<br>
+    <input type="checkbox" name="roll" value="105"> 105<br>
+</form>
+
+<h3>Selected Roll Numbers:</h3>
+<p id="selectedValues">None</p>
+
+<script>
+const checkboxes = document.querySelectorAll('input[name="roll"]');
+const output = document.getElementById("selectedValues");
+
+checkboxes.forEach(checkbox => {
+    checkbox.addEventListener('change', () => {
+        const selected = Array.from(checkboxes)
+                              .filter(cb => cb.checked)
+                              .map(cb => cb.value);
+        output.textContent = selected.length > 0 ? selected.join(', ') : 'None';
+    });
+});
+</script>
+
+</body>
+</html>
